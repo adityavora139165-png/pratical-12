@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marwadi University - Computer Engineering</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f5f5f5;
+}
+.header {
+background-color: #003366;
+color: white;
+text-align: center;
+padding: 20px;
+}
+.header h1 {
+margin: 0;
+font-size: 28px;
+}
+.header h3 {
+margin: 5px 0 15px;
+font-weight: normal;
+}
+nav {
+background-color: #002244;
+padding: 10px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-size: 14px;
+font-weight: bold;
+}
+nav a:hover {
+text-decoration: underline;
+}
+.container {
+width: 80%;
+margin: 20px auto;
+}
+.section {
+background: white;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.section h2 {
+margin-top: 0;
+color: #003366;
+}
+ul {
+margin: 10px 0;
+padding-left: 20px;
+}
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 15px;
+}
+.placeholder {
+background-color: #ccc;
+height: 150px;
+border-radius: 8px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: bold;
+color: #333;
+}
+.footer {
+background-color: #003366;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>Marwadi University</h1>
+<h3>Department of Computer Engineering</h3>
+</div>
+<nav>
+<a href="#vision">Vision</a>
+<a href="#mission">Mission</a>
+<a href="#psos">Program Specific Outcomes</a>
+<a href="#courses">Courses Offered</a>
+<a href="#gallery">Image Gallery</a>
+<a href="#recruiters">Top Recruiters</a>
+</nav>
+<div class="container">
+<div id="vision" class="section">
+  <h2>Vision</h2>
+<p>To impart quality technical education through research, innovation, and teamwork
+for creating professionally superior manpower that meets global challenges of engineering
+industries and research organizations.</p>
+</div>
+<div id="mission" class="section">
+<h2>Mission</h2>
+<ul>
+<li>Maintain state-of-the-art ICT enabled teaching methodologies.</li>
+<li>Enable graduates to become skilled professionals and innovators.</li>
+<li>Provide knowledge, skills, and attitudes for success as entrepreneurs, leaders, and
+team players.</li>
+<li>Prepare graduates for lifelong learning and career challenges.</li>
+</ul>
+</div>
+<div id="psos" class="section">
+<h2>Program Specific Outcomes (PSOs)</h2>
+<ul>
+<li>Apply knowledge in design and development of computer-based systems
+addressing societal needs.</li>
+<li>Adapt to emerging technological advancements including cybersecurity, AI/VR,
+and IoT.</li>
+</ul>
+</div>
+<div id="courses" class="section">
+<h2>Courses Offered</h2>
+<ul>
+<li>B.Tech in Computer Engineering</li>
+<li>B.Tech in Cyber Security</li>
+<li>M.Tech in Computer Engineering</li>
+<li>Ph.D. in Computer Science & Engineering</li>
+</ul>
+</div>
+<div id="recruiters" class="section">
+<h2>Top Recruiters</h2>
+<ul>
+<li>TCS</li>
+<li>Infosys</li>
+<li>Cognizant</li>
+<li>Wipro</li>
+<li>Capgemini</li>
+<li>L&T Infotech</li>
+<li>Reliance Industries</li>
+</ul>
+</div>
+</div>
+<div class="footer">
+<p>© 2025 Marwadi University - Department of Computer Engineering</p>
+</div>
+</body>
+</html>
